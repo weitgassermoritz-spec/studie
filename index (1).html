@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studie zur Online-Reiseberatung</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #f5f7fa;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 40px;
+            max-width: 520px;
+            width: 100%;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+        .badge {
+            display: inline-block;
+            background: #e8f4f8;
+            color: #1a7fa8;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        h1 {
+            font-size: 22px;
+            color: #1a1a2e;
+            margin-bottom: 12px;
+            line-height: 1.3;
+        }
+        .subtitle {
+            font-size: 15px;
+            color: #555;
+            margin-bottom: 24px;
+            line-height: 1.5;
+        }
+        .info {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 16px;
+            margin-bottom: 24px;
+            text-align: left;
+        }
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 14px;
+            color: #444;
+            padding: 6px 0;
+        }
+        .info-item span { font-size: 18px; }
+        .author {
+            margin-top: 24px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            font-size: 13px;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="badge">Bachelorarbeit – FH Wien der WKW</div>
+        <h1>Studie zur Online-Reiseberatung</h1>
+        <p class="subtitle">
+            Vielen Dank, dass Sie sich die Zeit nehmen! Der Chat startet gleich automatisch.
+        </p>
+        <div class="info">
+            <div class="info-item"><span>&#9201;</span> Dauer: ca. 5-7 Minuten</div>
+            <div class="info-item"><span>&#128274;</span> Anonym und freiwillig</div>
+            <div class="info-item"><span>&#128172;</span> Bitte nur die Antwort-Buttons verwenden</div>
+        </div>
+        <div class="author">
+            Moritz Weitgasser · Tourismusmanagement · FH Wien der WKW
+        </div>
+    </div>
+
+    <script type="text/javascript">
+        (function(d, t) {
+            var v = d.createElement(t), s = d.getElementsByTagName(t)[0];
+            v.onload = function() {
+                window.voiceflow.chat.load({
+                    verify: { projectID: '69aea046b198aaea3029869b' },
+                    url: 'https://general-runtime.voiceflow.com',
+                    versionID: 'production',
+                    voice: {
+                        url: "https://runtime-api.voiceflow.com"
+                    }
+                }).then(function() {
+                    window.voiceflow.chat.open();
+                });
+            }
+            v.src = "https://cdn.voiceflow.com/widget-next/bundle.mjs";
+            v.type = "text/javascript";
+            s.parentNode.insertBefore(v, s);
+        })(document, 'script');
+    </script>
+</body>
+</html>
